@@ -1,11 +1,11 @@
 {
   "id": "prompt-optimizer",
   "name": "提示词优化器",
-  "version": "1.0.1",
+  "version": "1.4.4",
   "minAppVersion": "1.1.0",
   "sdkVersion": "^0.3.15",
   "author": "CC GUI 本地移植",
-  "description": "完整移植 prompt-optimizer v2.13.0 的 41 个官方提示词模板（基础/上下文/图像/变量四大类 15 个子模式）。修复：ui:overlay 宿主容器为 pointer-events:none，弹窗未显式声明 auto 导致整层不可点。",
+  "description": "完整移植 prompt-optimizer v2.13.0 的 41 个模板。v1.4.x 弹窗改左右双栏工作台（<760px 回落单栏）、真实执行阶段时间线（waiting 拆读配置/发送子步，完成后折叠）、头部静态连接徽章（通道·模型，零探测请求）、主操作按钮语义化放大。v1.4.1 加宽弹窗、根除栏内横向滚动条、时间线改竖向连接节点并细化步骤。",
   "tier": "js",
   "permissions": [
     "ui:composer-status",
